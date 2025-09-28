@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="4.0">
+    <servlet>
+        <servlet-name>AuthHandler</servlet-name>
+        <servlet-class>Practical_3_AuthServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthHandler</servlet-name>
+        <url-pattern>/authservlet</url-pattern>
+    </servlet-mapping>
+</web-app>
